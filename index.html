@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Color & Image Switcher</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      color: purple;
+    }
+
+    /* Button styles */
+    #buttonContainer button {
+      margin: 5px;
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+
+    /* Image styles */
+    #imageContainer {
+      margin-top: 30px;
+    }
+
+    /* Image title styles */
+    #imageTitle {
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    /* Image display styles */
+    img {
+      width: 300px;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>Color/Image Switcher</h1>
+
+  <!-- Color buttons -->
+  <div id="buttonContainer">
+    <button onclick="changeBackground('red')">Red</button>
+    <button onclick="changeBackground('yellow')">Yellow</button>
+    <button onclick="changeBackground('green')">Green</button>
+    <button onclick="changeBackground('black')">Black</button>
+    <button onclick="changeBackground('random')">Random</button>
+  </div>
+
+  <!-- Image viewer -->
+  <div id="imageContainer">
+    <div id="imageTitle">Image Title</div>
+    <img id="displayedImage">
+    <br>
+    <button onclick="showNextImage()">Next</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
